@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Don Guille · Menú Digital</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div id="screenRegistro" class="screen active"></div>
+    <div id="screenMenu" class="screen"></div>
+    <div id="screenPago" class="screen"></div>
+    <div id="screenConfirmacion" class="screen"></div>
+
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/models/Clientemodel.js"></script> 
+    <script src="js/models/PedidoModel.js"></script>
+    <script src="js/services/storage/LocalStorageService.js"></script>
+    <script src="js/services/firebase/firebaseService.js"></script>
+    <script src="js/services/pedido/pedidoService.js"></script>
+    <script src="js/stateManager.js"></script>
+    <script src="js/components/plato.js"></script>
+    <script src="js/components/menu.js"></script>
+    <script src="js/components/carrito.js"></script>
+    <script src="js/views/RegistroView.js"></script>
+    <script src="js/views/MenuView.js"></script>
+    <script src="js/views/PagoView.js"></script>
+    <script src="js/views/ConfirmacionView.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
